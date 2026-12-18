@@ -60,9 +60,8 @@ if type "rbenv" > /dev/null 2>&1; then
 	eval "$(rbenv init - zsh)"
 fi
 
-### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
-export PATH="/Users/takumi.sue/.rd/bin:$PATH"
-### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
+# Rancher Desktop 付属の kubectl/helm より asdf のものを優先するため、末尾に足す
+export PATH="$PATH:$HOME/.rd/bin"
 
 # opencode
 export PATH=/home/takumi/.opencode/bin:$PATH
